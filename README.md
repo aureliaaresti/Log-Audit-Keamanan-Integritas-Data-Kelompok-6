@@ -36,4 +36,4 @@ Daanya Kirana Arifa (25031554272)
 Hasil pengujian menunjukkan kemampuan masing-masing verifikator dalam mendeteksi manipulasi data serta perbandingan performa verifikasi menggunakan Merkle Proof dan verifikasi penuh.
 
 ## Dokumentasi
-Laporan akhir proyek tersedia pada file LAPORAN_AKHIR_KID.pdf.
+Laporan akhir proyek tersedia pada file LAPORAN AKHIR KID_KEL 6_2025E.pdf.
